@@ -15,7 +15,7 @@ phases:
       - echo Pushing image to ECR...
       - docker push $ECR_REPO_URI:$IMAGE_TAG
       - docker push $ECR_REPO_URI:latest
-      - printf '[{"name":"welcome","imageUri":"%s"}]' $ECR_REPO_URI:$IMAGE_TAG > imagedefinitions.jsonn
+      - printf '[{"name":"welcome","imageUri":"%s"}]' $ECR_REPO_URI:$IMAGE_TAG > imagedefinitions.json
 artifacts:
   files:
     - imagedefinitions.json
